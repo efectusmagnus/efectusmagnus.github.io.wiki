@@ -14,7 +14,7 @@ The aim of this project was to build a portfolio, as part of the Front-End Nanod
 
 ### Working process
 
-As for a layout system, I used flexbox, for the project section, and a 3-column system for the textbox. I found the 3-column system very useful for its capability to make the text goes to the next line or column without breaking the flow and adapting itself to all devices. I also used hyphenation to make the syllables be separated like in a book (I saw an example in W3Schools).
+As for a layout system, I used flexbox, for the project section, and a 3-column system for the textbox. I found the 3-column system very useful for its capability to make the text goes to the next line or column without breaking the flow and adapting itself to all devices. I also used hyphenation to make the syllables be separated like in a book (I saw an example in W3Schools and MDN Web Docs).
 
 Thinking about the user, I introduced a button to show or hide text content, so that the reader of little screens would not have to scroll unnecessarily. And I also tried to reduce the resolution to its minimum while maintaining an acceptable image quality to enables high load pages, like it was showed in the  **Responsive Images Course** in Udacity. The images are all responsive.
 
@@ -32,4 +32,4 @@ The gif of the Animals Trading Card was not made by me. I only took the link and
 
 ### Authorization
 
-You can use my images if you cite my name.
+You can use my images if you cite my name. (Efectusmagnus or Alba Aureum). 
