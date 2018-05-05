@@ -1,4 +1,3 @@
-Welcome to the efectusmagnus.github.io wiki!
 # efectusmagnus.github.io
 ## Introduction
 
