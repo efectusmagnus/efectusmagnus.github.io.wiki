@@ -9,7 +9,7 @@ That is my portfolio presentation for my second Udacity project.
 
 The aim of this project was to build a portfolio, as part of the Front-End Nanodegree Program (Udacity), with at least four images, a title text with h1, h2, etc., a regular paragraph text and a logo. The project should follow a mockup. And other minor code criteria.
 
-
+![Mockup to follow and my portfolio project](https://photos.app.goo.gl/NeI260oRLZQAd47B3)
 
 ### Working process for
 
