@@ -27,9 +27,9 @@ For styling purposes, I used Google Fonts, Adobe Capture (to find a similar mock
 
 The “towns news” was an exercise that we had to ameliorate. Though its images and SVG code were all completely made by me. This placeholder exercise will be excluded, changed or be replaced by another main project in the future. The pixel-art-maker is still under construction, for the design looks not satisfying for me.
 
+### Content added from other sources 
+The gif of the Animals Trading Card was not made by me. I only took the link and attached it to my project. For the exercise placeholder, there are bits of code that were not written by me. Although I worked on the code a lot.
+
 ### Authorization
 
 You can use my images if you cite my name.
-
-### Content added from other sources 
-The gif of the Animals Trading Card was not made by me. I only took the link and attached it to my project. For the exercise placeholder, there are bits of code that were not written by me. Although I worked on the code a lot.
