@@ -1,9 +1,5 @@
 # efectusmagnus.github.io
-## Introduction
-
 That is my portfolio presentation for my second Udacity project.
-
-## Project Portfolio
 
 ### Project Requirements
 
