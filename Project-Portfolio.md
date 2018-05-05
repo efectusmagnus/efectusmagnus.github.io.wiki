@@ -10,6 +10,8 @@ The aim of this project was to build a portfolio, as part of the Front-End Nanod
 
 ![The Udacity#s Mockup and my portfolio project.](https://i.imgur.com/8hw64Hx.png)
 
+***
+
 ### Working process
 
 As for a layout system, I used flexbox, for the project section, and a 3-column system for the textbox. I found the 3-column system very useful for its capability to make the text goes to the next line or column without breaking the flow and adapting itself to all devices. I also used hyphenation to make the syllables be separated like in a book.
