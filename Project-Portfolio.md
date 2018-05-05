@@ -18,7 +18,7 @@ As for a layout system, I used flexbox, for the project section, and a 3-column 
 
 Thinking about the user, I introduced a button to show or hide text content, so that the reader of little screens would not have to scroll unnecessarily. And I also tried to reduce the resolution to its minimum while maintaining an acceptable image quality to enables high load pages, like it was showed in the  **Responsive Images Course** in Udacity. The images are all responsive.
 
-At first, I planned to put all the images in SVG code. I made them with Adobe Draw and Adobe Illustrator to be vector files. Because the size was too big for the HTML, I transformed them in “jpg low”, for as png, it had a bigger size and slow load speed with the same image's quality. For the main image, I used an SVG code, instead of transforming it into SVG file or png. Then, I optimized the code with the _SVG Optimizer of Peter Collingridge_ [SVG Optimizer of Peter Collingridge]I tried, when it was possible, to put the style of the SVG in the CSS file. I also searched to make the SVG code accessible by screen readers.
+At first, I planned to put all the images in SVG code. I made them with Adobe Draw and Adobe Illustrator to be vector files. Because the size was too big for the HTML, I transformed them in “jpg low”, for as png, it had a bigger size and slow load speed with the same image's quality. For the main image, I used an SVG code, instead of transforming it into SVG file or png. Then, I optimized the code with the [SVG Optimizer of Peter Collingridge](http://petercollingridge.appspot.com/svg-optimiser). I tried, when it was possible, to put the style of the SVG in the CSS file. I also searched to make the SVG code accessible by screen readers.
 
 ### Things that will be changed
 
