@@ -20,6 +20,9 @@ Thinking about the user, I introduced a button to show or hide text content, so 
 
 At first, I planned to put all the images in SVG code. I made them with Adobe Draw and Adobe Illustrator to be vector files. Because the size was too big for the HTML, I transformed them in “jpg low”, for as png, it had a bigger size and slow load speed with the same image's quality. For the main image, I used an SVG code, instead of transforming it into SVG file or png. Then, I optimized the code with the [SVG Optimizer of Peter Collingridge](http://petercollingridge.appspot.com/svg-optimiser). I tried, when it was possible, to put the style of the SVG in the CSS file. I also searched to make the SVG code accessible by screen readers.
 
+As a source of learning to code, I looked at W3Schools, DevTools, MDN Web docs and Stack Overflow. I also used code that I learned during the Udacity’s course, as well as made use of the knowledge of the course “Responsive Images” of Udacity.
+For styling purposes, I used Google Fonts, Adobe Capture (to find a similar mockup font), Adobe Photoshop (for the image optimization) and Adobe Illustrator (for my svg code). 
+
 ### Things that will be changed
 
 The “towns news” was an exercise that we had to ameliorate. Though its images and SVG code were all completely made by me. This placeholder exercise will be excluded, changed or be replaced by another main project in the future. The pixel-art-maker is still under construction, for the design looks not satisfying for me.
@@ -30,5 +33,3 @@ You can use my images if you cite my name.
 
 ### Content added from other sources 
 The gif of the Animals Trading Card was not made by me. I only took the link and attached it to my project. For the exercise placeholder, there are bits of code that were not written by me. Although I worked on the code a lot.
-
-As a source of learning to code, I looked at W3Schools and DevTools. I also used code that I learned during the Udacity’s course, as well as made use of the knowledge of the course “Responsive Images” of Udacity.
